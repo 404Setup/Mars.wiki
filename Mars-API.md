@@ -97,3 +97,14 @@ The public API does not require authentication.
 
 
 # Private API
+## Authenticate
+Authentication is performed by carrying the mars_token field in the cookie.
+
+## Create Project
+`[POST] /v2/new/project`
+
+```
+{
+    "project_id": "string"
+}
+```
