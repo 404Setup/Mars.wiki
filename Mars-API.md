@@ -136,7 +136,7 @@ Authentication is performed by carrying the mars_token field in the cookie.
 
 ```
 {
-    "name"： "string",
+    "name": "string",
     "project": "string"
 }
 ```
