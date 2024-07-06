@@ -114,8 +114,6 @@ The public API does not require authentication.
 `[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads`
 
 ### v1.1.0
-`[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads/{downloadNumber}`
-
 `[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads/{downloadID}`
 
 ## version-family-controller
