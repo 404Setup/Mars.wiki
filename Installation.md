@@ -9,3 +9,10 @@ Memory: 50M
 Disk: 5G (Most of them are used to store databases and files, because Mars does not support third-party links)
 
 Network: tcp4/tcp6
+
+## Setup
+1. download
+2. run
+3. modify configuration
+4. run
+5. done
