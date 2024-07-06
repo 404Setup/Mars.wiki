@@ -110,7 +110,13 @@ The public API does not require authentication.
 ```
 
 ## download-controller
+### v1.0.0
 `[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads`
+
+### v1.1.0
+`[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads/{downloadNumber}`
+
+`[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads/{downloadID}`
 
 ## version-family-controller
 not support
@@ -184,6 +190,14 @@ Result:
 ```
 
 ## Create Download
+
+### Params [With Query]
+- project: string
+- version: string
+- filename: string [Deprecated in `v1.1.0`]
+- build: int
+
+### v1.0.0
 `[POST] /v2/new/download?project=string&version=string&build=int&filename=string`
 
 File: `application=@file.jar`
@@ -191,4 +205,20 @@ File: `application=@file.jar`
 example: 
 ```
 curl -X POST -F 'application=@levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.jar' -b 'mars_token=****************' 'http://127.0.0.1:7743/v2/new/download?project=levelbukkit&version=1.20.6&build=1&filename=levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.jar'
+```
+
+### v1.1.0
+`[POST] /v2/new/download?project=string&version=string&build=int`
+
+#### Changes
+- Deprecated `filename` query parameter
+- Support uploading multiple files at the same time
+- In the same build, if the file hash is different, it is appended to the existing downloads
+- The file header is no longer required to be `application`
+
+File: `application1=@file.jar, application2=@file2.jar, application3=@file3.jar`
+
+example: 
+```
+curl -X POST -F 'paperclip=@levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.jar' -F 'bundler=@levelbukkit-bundler-1.20.6-R0.1-SNAPSHOT-mojmap.jar' -b 'mars_token=****************' 'http://127.0.0.1:7743/v2/new/download?project=levelbukkit&version=1.20.6&build=1'
 ```
