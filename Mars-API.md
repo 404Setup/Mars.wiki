@@ -54,30 +54,36 @@ The public API does not require authentication.
 
 ```json
 {
-  "project_id": "paper",
-  "project_name": "Paper",
-  "version": "1.18",
-  "builds": [
-    {
-      "build": 10,
-      "time": "2024-07-04T06:08:52.783Z",
-      "channel": "default",
-      "promoted": true,
-      "changes": [
+    "project_id": "levelbukkit",
+    "project_name": "levelbukkit",
+    "version": "1.20.6",
+    "builds": [
         {
-          "commit": "string",
-          "summary": "string",
-          "message": "string"
+            "build": 1,
+            "time": "2024-07-03T15:06:54Z",
+            "channel": "default",
+            "promoted": false,
+            "changes": null,
+            "downloads": {
+                "bundler": {
+                    "name": "levelbukkit-bundler-1.20.6-R0.1-SNAPSHOT-mojmap.jar",
+                    "sha256": "14f78ffd94d596ed33f7f92f391f9e18a571885f5a22329cbdebcbef5418cfd1"
+                },
+                "paperclip": {
+                    "name": "levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.jar",
+                    "sha256": "958274a3add23b5599e6426f63c0bde77718619f77f46645c2b6b0a646724cf6"
+                }
+            }
+        },
+        {
+            "build": 2,
+            "time": "2024-07-03T20:20:27Z",
+            "channel": "default",
+            "promoted": false,
+            "changes": null,
+            "downloads": null
         }
-      ],
-      "downloads": {
-        "application": {
-          "name": "paper-1.18-10.jar",
-          "sha256": "f065e2d345d9d772d5cf2a1ce5c495c4cc56eb2fcd6820e82856485fa19414c8"
-        }
-      }
-    }
-  ]
+    ]
 }
 ```
 
@@ -86,26 +92,24 @@ The public API does not require authentication.
 
 ```json
 {
-  "project_id": "paper",
-  "project_name": "Paper",
-  "version": "1.18",
-  "build": 10,
-  "time": "2024-07-04T06:12:43.218Z",
-  "channel": "default",
-  "promoted": true,
-  "changes": [
-    {
-      "commit": "string",
-      "summary": "string",
-      "message": "string"
+    "project_id": "levelbukkit",
+    "project_name": "levelbukkit",
+    "channel": "default",
+    "version": "1.20.6",
+    "build": 1,
+    "promoted": false,
+    "time": "2024-07-03T15:06:54Z",
+    "changes": null,
+    "downloads": {
+        "bundler": {
+            "name": "levelbukkit-bundler-1.20.6-R0.1-SNAPSHOT-mojmap.jar",
+            "sha256": "14f78ffd94d596ed33f7f92f391f9e18a571885f5a22329cbdebcbef5418cfd1"
+        },
+        "paperclip": {
+            "name": "levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.jar",
+            "sha256": "958274a3add23b5599e6426f63c0bde77718619f77f46645c2b6b0a646724cf6"
+        }
     }
-  ],
-  "downloads": {
-    "application": {
-      "name": "paper-1.18-10.jar",
-      "sha256": "f065e2d345d9d772d5cf2a1ce5c495c4cc56eb2fcd6820e82856485fa19414c8"
-    }
-  }
 }
 ```
 
