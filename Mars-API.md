@@ -3,6 +3,10 @@ Mars will strictly return a 404 status code when no data is found, instead of:
 - backend: HTTP Status: `200`, Body: `{"status": 404}`
 - frontend: 😅
 
+## API Version
+- Public API: 1.1.0
+- Private API: 1.1.0
+
 ## Error Schema
 ```
 {
