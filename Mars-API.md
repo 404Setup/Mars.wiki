@@ -63,7 +63,11 @@ The public API does not require authentication.
             "time": "2024-07-03T15:06:54Z",
             "channel": "default",
             "promoted": false,
-            "changes": null,
+            "changes": {
+                "commit": "string",
+                "summary": "string",
+                "message": "string"
+            },
             "downloads": {
                 "bundler": {
                     "name": "levelbukkit-bundler-1.20.6-R0.1-SNAPSHOT-mojmap.jar",
@@ -99,7 +103,11 @@ The public API does not require authentication.
     "build": 1,
     "promoted": false,
     "time": "2024-07-03T15:06:54Z",
-    "changes": null,
+    "changes": {
+        "commit": "string",
+        "summary": "string",
+        "message": "string"
+    },
     "downloads": {
         "bundler": {
             "name": "levelbukkit-bundler-1.20.6-R0.1-SNAPSHOT-mojmap.jar",
