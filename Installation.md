@@ -2,13 +2,11 @@
 Mars does not support TLS yet, so you should place it behind any proxy server instead of exposing Mars directly to the public network.
 
 ## Hardware Requirements
-CPU: Before v1.1.0 (but not including v1.1.0), AVX2 is mandatory
+CPU: a amd64/x64_64 arch cpu
 
-Memory: 50M
+Memory: 30M+
 
-Disk: 5G (Most of them are used to store databases and files, because Mars does not support third-party links)
-
-Network: tcp4/tcp6
+Disk: 512M+ (Most of them are used to store databases and files, because Mars does not support third-party links)
 
 ## Setup
 1. download
