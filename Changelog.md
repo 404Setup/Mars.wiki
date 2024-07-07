@@ -1,3 +1,14 @@
+## v1.2.0
+### Fix
+- [Download API (Private)] The generated ID cannot be used in some cases
+- [Download API (Private)] The pointer offset caused by hash calculation makes the written file empty
+
+### Upgrade
+The database formats from `v1.1.0` to `v1.2.0` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `id` field structure in the `builds` table has been updated.
+
+### Tips
+Fasthttp will cause the file to remain in memory after reading, but it will not continue to expand. It is used as a buffer, so the bodySize needs to be set in advance.
+
 ## v1.1.0
 ### New
 - [Download API (Private)] There can now be multiple files in a Downloads structure
