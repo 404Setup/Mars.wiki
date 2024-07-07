@@ -1,4 +1,7 @@
 ## v1.2.0
+### New
+- [Download API (Private)] Active GC (after successful call, default: false)
+
 ### Fix
 - [Download API (Private)] The generated ID cannot be used in some cases
 - [Download API (Private)] The pointer offset caused by hash calculation makes the written file empty
@@ -6,8 +9,10 @@
 ### Upgrade
 The database formats from `v1.1.0` to `v1.2.0` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `id` field structure in the `builds` table has been updated.
 
+The configuration format from v1.1.0 to v1.2.0 is incompatible and cannot be upgraded automatically.
+
 ### Tips
-Fasthttp will cause the file to remain in memory after reading, but it will not continue to expand. It is used as a buffer, so the bodySize needs to be set in advance.
+fasthttp will cause the file to remain in memory after being read, but will not continue to be expanded. It is used as a buffer, so bodySize needs to be set in advance. Or enable active GC.
 
 ## v1.1.0
 ### New
