@@ -6,6 +6,9 @@
 - [Download API (Private)] The generated ID cannot be used in some cases
 - [Download API (Private)] The pointer offset caused by hash calculation makes the written file empty
 
+### Change
+- [Build API (Private)] Initial buildID changed from 0 to 1
+
 ### Upgrade
 The database formats from `v1.1.0` to `v1.2.0` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `id` field structure in the `builds` table has been updated.
 
