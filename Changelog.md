@@ -8,6 +8,7 @@
 
 ### Change
 - [Build API (Private)] Initial buildID changed from 0 to 1
+- [Mars] No longer provide v2, v3 build packages
 
 ### Upgrade
 The database formats from `v1.1.0` to `v1.2.0` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `id` field structure in the `builds` table has been updated.
