@@ -1,5 +1,6 @@
-Config Version: 1.3.0
-Database Version: 1.2.0
+**Config Version**: 1.3.0
+
+**Database Version**: 1.2.0
 
 ## v1.3.0
 ```yaml
