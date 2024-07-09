@@ -2,6 +2,7 @@
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.0/total?color=red&style=flat-square)
 ### New
 - [Download API (Private)] All Recycled (after successful call, default: false)
+- [Download API (Public/Private)] Support third-party link download
 - [Family API (Public)] version-family-controller support
 - [Mars] TLS Support (Experimental)
 
