@@ -2,9 +2,17 @@
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.0/total?color=red&style=flat-square)
 ### New
 - [Download API (Private)] All Recycled (after successful call, default: false)
+- [Download API (Private)] New parameter `url`
 - [Download API (Public/Private)] Support third-party link download
 - [Family API (Public)] version-family-controller support
 - [Mars] TLS Support (Experimental)
+
+### Change
+- [Download API (Private)] Adjust GC position
+
+### Components Version
+- [Private API] v1.1.0 => v1.3.0
+- [Public API] v1.2.0 => v1.3.0
 
 ### Upgrade
 The configuration format from v1.2.0 to v1.3.0 is incompatible and cannot be upgraded automatically.
@@ -21,6 +29,10 @@ The configuration format from v1.2.0 to v1.3.0 is incompatible and cannot be upg
 ### Change
 - [Build API (Private)] Initial buildID changed from 0 to 1
 - [Mars] No longer provide v2, v3 build packages
+
+### Components Version
+- [Public API] v1.1.0 => v1.2.0
+- [Database] v1.1.0 => v1.2.0
 
 ### Upgrade
 The database formats from `v1.1.0` to `v1.2.0` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `id` field structure in the `builds` table has been updated.
@@ -40,6 +52,10 @@ fasthttp will cause the file to remain in memory after being read, but will not 
 ### Change
 - [Download API (Private)] Deprecated filename parameter
 
+### Components Version
+- [Private API] v1.0.0 => v1.1.0
+- [Public API] v1.0.0 => v1.1.0
+- [Database] v1.0.0 => v1.1.0
 
 ### Upgrade
 The database formats from `v1.0.0` to `v1.1.0` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `downloads` field structure in the `builds` table has been updated.
