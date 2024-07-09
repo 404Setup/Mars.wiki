@@ -1,4 +1,5 @@
 ## v1.3.0 (Pre Release)
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.0/total?color=red&style=flat-square)
 ### New
 - [Download API (Private)] All Recycled (after successful call, default: false)
 - [Family API (Public)] version-family-controller support
@@ -8,6 +9,7 @@
 The configuration format from v1.2.0 to v1.3.0 is incompatible and cannot be upgraded automatically.
 
 ## v1.2.0
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.2.0/total?color=red&style=flat-square)
 ### New
 - [Download API (Private)] Active GC (after successful call, default: false)
 
@@ -28,6 +30,7 @@ The configuration format from v1.1.0 to v1.2.0 is incompatible and cannot be upg
 fasthttp will cause the file to remain in memory after being read, but will not continue to be expanded. It is used as a buffer, so bodySize needs to be set in advance. Or enable active GC.
 
 ## v1.1.0
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.1.0/total?color=red&style=flat-square)
 ### New
 - [Download API (Private)] There can now be multiple files in a Downloads structure
 - [Download API (Public)] The corresponding document can be downloaded by specifying the ID
@@ -41,3 +44,7 @@ fasthttp will cause the file to remain in memory after being read, but will not 
 The database formats from `v1.0.0` to `v1.1.0` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `downloads` field structure in the `builds` table has been updated.
 
 The configuration format from v1.0.0 to v1.1.0 is incompatible and cannot be upgraded automatically.
+
+## v1.0.0
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.0.0/total?color=red&style=flat-square)
+mars release
