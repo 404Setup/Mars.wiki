@@ -304,19 +304,6 @@ curl -X POST -F 'paperclip=@levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.ja
 ```
 
 ### v1.3.0
-`[POST] /v2/new/download`
-
-Schema:
-```json
-{
-    "project": "string",
-    "version": "string",
-    "build": "int",
-    "file": {
-        "bundler": "https://github.com/abc",
-        "paperclip": "https://github.com/def"
-    } <- This structure is only needed when the file is not stored on Mars.
-}
 
 #### Changes
 - [Download API (Private)] All Recycled (after successful call, default: false)
