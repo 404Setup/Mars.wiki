@@ -163,6 +163,7 @@ Authentication is performed by carrying the mars_token field in the cookie.
 ## Create Project
 `[POST] /v2/new/project`
 
+Schema:
 ```json
 {
     "project_id": "string"
@@ -172,6 +173,7 @@ Authentication is performed by carrying the mars_token field in the cookie.
 ## Create Version Family/Group
 `[POST] /v2/new/version_family`
 
+Schema:
 ```
 {
     "name": "string",
@@ -182,6 +184,7 @@ Authentication is performed by carrying the mars_token field in the cookie.
 ## Create Version
 `[POST] /v2/new/version`
 
+Schema:
 ```json
 {
     "version": "string",
