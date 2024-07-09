@@ -1,6 +1,8 @@
-## v1.3.0
+## v1.3.0 (Pre Release)
 ### New
 - [Download API (Private)] All Recycled (after successful call, default: false)
+- [Family API (Public)] version-family-controller support
+- [Mars] TLS Support (Experimental)
 
 ### Upgrade
 The configuration format from v1.2.0 to v1.3.0 is incompatible and cannot be upgraded automatically.
