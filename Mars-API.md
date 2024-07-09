@@ -253,6 +253,22 @@ Result:
 }
 ```
 
+## Create Download (external link) [v1.3.0+]
+`[POST] /v2/new/external_download`
+
+> This API and Create Download coexist
+
+### Post Params
+- project: string
+- version: string
+- build: int
+- file: map[string]string
+
+example:
+```bash
+curl -X POST -b 'mars_token=****************' --data '{"project":"vine","version": "1.20.6","build": 1,"file": {"tranic": "https://github.com/LevelTranic","404": "https://github.com/404Setp"}' 'http://127.0.0.1:7743/v2/new/external_download'
+```
+
 ## Create Download
 
 ### Params [With Query]
@@ -279,6 +295,33 @@ curl -X POST -F 'application=@levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.
 - Support uploading multiple files at the same time
 - In the same build, if the file hash is different, it is appended to the existing downloads
 - The file header is no longer required to be `application`
+
+File: `application1=@file.jar, application2=@file2.jar, application3=@file3.jar`
+
+example: 
+```
+curl -X POST -F 'paperclip=@levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.jar' -F 'bundler=@levelbukkit-bundler-1.20.6-R0.1-SNAPSHOT-mojmap.jar' -b 'mars_token=****************' 'http://127.0.0.1:7743/v2/new/download?project=levelbukkit&version=1.20.6&build=1'
+```
+
+### v1.3.0
+`[POST] /v2/new/download`
+
+Schema:
+```json
+{
+    "project": "string",
+    "version": "string",
+    "build": "int",
+    "file": {
+        "bundler": "https://github.com/abc",
+        "paperclip": "https://github.com/def"
+    } <- This structure is only needed when the file is not stored on Mars.
+}
+
+#### Changes
+- [Download API (Private)] All Recycled (after successful call, default: false)
+- [Download API (Private)] Adjust GC position
+- [Download API (Private)] buildID can no longer be 0
 
 File: `application1=@file.jar, application2=@file2.jar, application3=@file3.jar`
 
