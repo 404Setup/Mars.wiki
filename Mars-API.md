@@ -133,7 +133,25 @@ The public API does not require authentication.
 `[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads/{downloadID}`
 
 ## version-family-controller
+### Before v1.3.0
 not support
+
+### v1.3.0
+`[GET] /v2/projects/{project}/version_group/{family}`
+
+Result:
+```json
+{
+    "project_id": "levelbukkit",
+    "project_name": "levelbukkit",
+    "version_group": "1.20",
+    "versions": [
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+    ]
+}
+```
 
 ## version-family-builds-controller
 not support
