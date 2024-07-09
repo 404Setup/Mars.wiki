@@ -5,7 +5,7 @@ Mars will strictly return a 404 status code when no data is found, instead of:
 
 ## API Version
 - Public API: 1.3.0
-- Private API: 1.1.0
+- Private API: 1.3.0
 
 ## Error Schema
 ```
