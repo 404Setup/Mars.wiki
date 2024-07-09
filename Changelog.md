@@ -5,10 +5,11 @@
 - [Download API (Public/Private)] Support third-party link download
 - [Family API (Public)] version-family-controller support
 - [Mars] TLS Support (Experimental)
+- [ExternalDownload API (Private)] New API -> [Private Download API supporting third-party links](https://github.com/LevelTranic/Mars/wiki/Mars-API#create-download-external-link-v130)
 
 ### Change
 - [Download API (Private)] Adjust GC position
-- [Download API (Private)] The request format has changed, go to [API-Docs](https://github.com/LevelTranic/Mars/wiki/Mars-API#create-download) to view
+- [Download API (Private)] BuildID can no longer be 0
 
 ### Components Version
 - [Private API] v1.1.0 => v1.3.0
