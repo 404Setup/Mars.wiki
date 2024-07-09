@@ -26,6 +26,34 @@ The public API is basically the same as api.papermc.io, except that some behavio
 
 The public API does not require authentication.
 
+## index-controller
+`[Any] /`
+
+### Before v1.3.0
+```json
+{
+    "server": "Tranic Mars",
+    "github": "https://github.com/LevelTranic/Mars",
+    "docs": "https://github.com/LevelTranic/Mars/wiki/Mars-API",
+    "platform": "windows/amd64"
+}
+```
+
+### v1.3.0
+```json
+{
+    "server": "Tranic Mars",
+    "github": "https://github.com/LevelTranic/Mars",
+    "docs": "https://github.com/LevelTranic/Mars/wiki/Mars-API",
+    "platform": "windows/amd64",
+    "version": {
+        "core": "v1.3.0",
+        "api": "v1.3.0",
+        "database": "v1.2.0"
+    }
+}
+```
+
 ## projects-controller
 `[GET] /v2/projects`
 
