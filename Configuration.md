@@ -1,7 +1,3 @@
-**Config Version**: 1.3.0
-
-**Database Version**: 1.2.0
-
 ## v1.3.0
 ```yaml
 auth_token: WlVReVcySkRNRUJoVERrbFlrZzBLbUZJTTBCb1FqQmVZMFV3Sm1OS01WNWhRak4r
