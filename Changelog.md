@@ -1,4 +1,4 @@
-## v1.3.0 (Pre Release)
+## v1.3.0
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.0/total?color=red&style=flat-square)
 ### New
 - [Download API (Private)] All Recycled (after successful call, default: false)
