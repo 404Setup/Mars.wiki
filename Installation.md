@@ -1,11 +1,11 @@
 # Installation Mars Server
 Mars does not support TLS yet, so you should place it behind any proxy server instead of exposing Mars directly to the public network.
 
-## Hardware Requirements
-CPU: a amd64/x64_64 arch cpu
+## Minimum hardware requirements
+CPU: a amd64/x64_64 cpu
 
 ### Local Storage
-- Memory: 140M+
+- Memory: 80M-140M+
 - Disk: 1G+
 
 ### External Storage
