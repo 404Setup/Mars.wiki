@@ -48,7 +48,8 @@ The public API does not require authentication.
     "platform": "windows/amd64",
     "version": {
         "core": "v1.3.0",
-        "api": "v1.3.0",
+        "private_api": "v1.1.0",
+        "public_api": "v1.3.0",
         "database": "v1.2.0"
     }
 }
