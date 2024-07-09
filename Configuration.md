@@ -19,11 +19,13 @@ server:
   listen_mode: tcp
   # Listen Port
   listen_port: 7743
+  tls_in_cert:
+  tls_in_key:
   # The size of the body carried by the maximum request.
   # If it is smaller than the file size, the file may fail to be uploaded.
   # (default: 120 (MB))
   max_request_body_size: 120
-  # Set the max body size for bodies to be returned to the pool. 
+  # Set the max body size for bodies to be returned to the pool.
   # If the body size is larger it will be released instead of put back into the pool for reuse.
   # (default: req: 50 (MB); resp: 50 (MB))
   req_body_size: 50
