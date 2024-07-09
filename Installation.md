@@ -12,6 +12,11 @@ CPU: a amd64/x64_64 arch cpu
 - Memory: 20M+
 - Disk: 60M+
 
+## Recommended Hardware Configuration
+- CPU: Support AVX/AVX2
+- Memory: 256M
+- Disk: 5G (If your project is large)
+
 ## Setup
 1. download
 2. run
