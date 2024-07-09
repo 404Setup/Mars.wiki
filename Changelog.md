@@ -1,3 +1,10 @@
+## v1.3.0
+### New
+- [Download API (Private)] All Recycled (after successful call, default: false)
+
+### Upgrade
+The configuration format from v1.2.0 to v1.3.0 is incompatible and cannot be upgraded automatically.
+
 ## v1.2.0
 ### New
 - [Download API (Private)] Active GC (after successful call, default: false)
