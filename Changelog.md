@@ -2,13 +2,13 @@
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.0/total?color=red&style=flat-square)
 ### New
 - [Download API (Private)] All Recycled (after successful call, default: false)
-- [Download API (Private)] New parameter `url`
 - [Download API (Public/Private)] Support third-party link download
 - [Family API (Public)] version-family-controller support
 - [Mars] TLS Support (Experimental)
 
 ### Change
 - [Download API (Private)] Adjust GC position
+- [Download API (Private)] The request format has changed, go to [API-Docs](https://github.com/LevelTranic/Mars/wiki/Mars-API#create-download) to view
 
 ### Components Version
 - [Private API] v1.1.0 => v1.3.0
