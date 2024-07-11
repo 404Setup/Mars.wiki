@@ -1,3 +1,10 @@
+## v1.3.1
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.1/total?color=red&style=flat-square)
+### Change
+- [Mars] Mysql dependency update
+- [External Download API (Private)] Improved UUID generation mechanism
+
+
 ## v1.3.0
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.0/total?color=red&style=flat-square)
 ### New
