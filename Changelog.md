@@ -1,3 +1,18 @@
+## v1.4.0 EA (Pre release)
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.0-EA/total?color=red&style=flat-square)
+
+> The update content of the Pre-Release version has not been frozen and may be adjusted at any time.
+
+### Release Date
+2024.07.12 - 2024.07.14
+
+### New
+- [version-controller] add argument channel
+- [version-family-builds-controller] New API
+
+### Components Version
+- [Public API] v1.3.0 => v1.4.0
+
 ## v1.3.1
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.1/total?color=red&style=flat-square)
 ### Change
