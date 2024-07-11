@@ -151,6 +151,8 @@ The public API does not require authentication.
 ```
 
 ## download-controller
+> Both APIs are available
+
 ### v1.0.0
 `[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads`
 
