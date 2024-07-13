@@ -13,6 +13,18 @@
 ### Components Version
 - [Public API] v1.3.0 => v1.4.0
 
+## v1.3.3
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.3/total?color=red&style=flat-square)
+
+### New
+- [External Download API (Private)] Actively sniff filenames/file hashes (default: false)
+- [External Download API (Private)] Selectable file name (only available if active sniffing is not enabled or if no file name was detected)
+- [Download API (Public)] Downloadable using file name
+
+### Components Version
+- [Private API] v1.3.1 => v1.3.3
+- [Public API] v1.3.0 => v1.3.3
+
 ## v1.3.2
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.2/total?color=red&style=flat-square)
 
