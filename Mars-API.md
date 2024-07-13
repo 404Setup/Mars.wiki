@@ -256,15 +256,59 @@ Result:
 
 > This API and Create Download coexist
 
-### Post Params
+### v1.3.3
+
+#### Post Params
+- project: string
+- version: string
+- build: int
+- file: map[string]NewDownloadFileSchema
+
+#### NewDownloadFileSchema
+```json
+{
+    "name": "string", <- omitempty
+    "url": "string"
+}
+```
+
+#### Schema
+```json
+{
+    "project":"vine",
+    "version": "1.20.6",
+    "build": 1,
+    "file": {
+        "tranic": {
+             "url": "https://github.com/LevelTranic"
+         },
+        "404": {
+            "name": "vine-server.jar",
+            "url": "https://github.com/404Setp"
+        }
+    }
+}
+```
+
+### v1.3.0
+
+#### Post Params
 - project: string
 - version: string
 - build: int
 - file: map[string]string
 
-example:
-```bash
-curl -X POST -b 'mars_token=****************' --data '{"project":"vine","version": "1.20.6","build": 1,"file": {"tranic": "https://github.com/LevelTranic","404": "https://github.com/404Setp"}' 'http://127.0.0.1:7743/v2/new/external_download'
+Schema Example:
+```json
+{
+    "project":"vine",
+    "version": "1.20.6",
+    "build": 1,
+    "file": {
+        "tranic": "https://github.com/LevelTranic",
+        "404": "https://github.com/404Setp"
+    }
+}
 ```
 
 ## Create Download
@@ -300,10 +344,3 @@ example:
 ```
 curl -X POST -F 'paperclip=@levelbukkit-paperclip-1.20.6-R0.1-SNAPSHOT-mojmap.jar' -F 'bundler=@levelbukkit-bundler-1.20.6-R0.1-SNAPSHOT-mojmap.jar' -b 'mars_token=****************' 'http://127.0.0.1:7743/v2/new/download?project=levelbukkit&version=1.20.6&build=1'
 ```
-
-### v1.3.0
-
-#### Changes
-- [Download API (Private)] All Recycled (after successful call, default: false)
-- [Download API (Private)] Adjust GC position
-- [Download API (Private)] buildID can no longer be 0
