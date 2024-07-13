@@ -11,7 +11,7 @@
 - [version-family-builds-controller] New API
 
 ### Components Version
-- [Public API] v1.3.0 => v1.4.0
+- [Public API] v1.3.3 => v1.4.0
 
 ## v1.3.3
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.3/total?color=red&style=flat-square)
