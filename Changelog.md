@@ -13,6 +13,15 @@
 ### Components Version
 - [Public API] v1.3.0 => v1.4.0
 
+## v1.3.2
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.2/total?color=red&style=flat-square)
+
+### Change
+- [Family Database] Remove `id` field
+
+### Upgrade
+The database formats from `v1.2.0` to `v1.3.2` are incompatible and cannot be upgraded automatically. The reason for the incompatibility is that the `id` field structure in the `version_families` table has been updated.
+
 ## v1.3.1
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.1/total?color=red&style=flat-square)
 ### Change
