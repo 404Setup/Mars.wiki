@@ -12,17 +12,26 @@
 ### Release Date
 2024.07.16 - 2024.07.18
 
+
+
+
 ### New
-- [version-controller] add argument channel
-- [version-family-builds-controller] New API
-- [External Download API (Private)] Actively sniff filenames/file hashes (default: false)
-- [External Download API (Private)] Selectable file name (only available if active sniffing is not enabled or if no file name was detected)
-- [Download API (Public)] Downloadable using file name
-- [Mars] Sha256 processing now supports SIMD acceleration
+- [ ]  [version-controller] add argument channel
+- [ ] [version-family-builds-controller] New API
+- [x] [External Download API (Private)] Actively sniff filenames/file hashes (default: false)
+- [x] [External Download API (Private)] Selectable file name (only available if active sniffing is not enabled or if no file name was detected)
+- [x] [Download API (Public)] Downloadable using file name
+- [x] [Mars] Sha256 processing now supports SIMD acceleration
+- [x] [Mars] Optional json runtime
+- [x] [Mars] (json runtime) sonic optional JITPreTouch
 
 ### Components Version
 - [Private API] v1.3.1 => v1.4.0
 - [Public API] v1.3.0 => v1.4.0
+- [Configure] v1.3.0 => v1.4.0
+
+### Upgrade
+The configuration format from v1.3.0 to v1.4.0 is incompatible and cannot be upgraded automatically.
 
 ## v1.3.2
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.2/total?color=red&style=flat-square)
