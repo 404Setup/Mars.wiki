@@ -12,11 +12,8 @@
 ### Release Date
 2024.07.16 - 2024.07.18
 
-
-
-
 ### New
-- [ ]  [version-controller] add argument channel
+- [x]  [version-controller] add argument channel
 - [ ] [version-family-builds-controller] New API
 - [x] [External Download API (Private)] Actively sniff filenames/file hashes (default: false)
 - [x] [External Download API (Private)] Selectable file name (only available if active sniffing is not enabled or if no file name was detected)
