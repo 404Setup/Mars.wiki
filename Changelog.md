@@ -1,6 +1,8 @@
 ## v1.4.0 EA (Pre release)
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.0/total?color=red&style=flat-square)
 
+> **Everything is ready, v1.4.0 will be released on 07.16.**
+> 
 > v1.3.3 has too many changes, so it will be merged into v1.4.0
 > 
 > The update content of the Pre-Release version has not been frozen and may be adjusted at any time.
@@ -14,7 +16,7 @@
 
 ### New
 - [x]  [version-controller] add argument channel
-- [ ] [version-family-builds-controller] New API
+- [x] [version-family-builds-controller] New API
 - [x] [External Download API (Private)] Actively sniff filenames/file hashes (default: false)
 - [x] [External Download API (Private)] Selectable file name (only available if active sniffing is not enabled or if no file name was detected)
 - [x] [Download API (Public)] Downloadable using file name
