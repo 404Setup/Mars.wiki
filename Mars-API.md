@@ -80,6 +80,7 @@ The public API does not require authentication.
 
 ## version-controller
 `[GET] /v2/projects/{project}/versions/{version}/builds`
+`[GET] /v2/projects/{project}/versions/{version}/builds?channel={channel}` (in v1.4.0)
 
 ```json
 {
