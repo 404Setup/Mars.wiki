@@ -1,18 +1,9 @@
 ## v1.4.0 EA (Pre release)
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.0/total?color=red&style=flat-square)
 
-> **Everything is ready, v1.4.0 will be released on 07.16.**
-> 
-> v1.3.3 has too many changes, so it will be merged into v1.4.0
-> 
-> The update content of the Pre-Release version has not been frozen and may be adjusted at any time.
->
 > I re-set up the toolchain and automation so I can now provide builds for amdv1-v4 again, and additionally provide arm64 builds.
 >
 > Starting from v1.4.0, some components start to use SIMD acceleration, using processors that support avx512, and the amdv4 build package can achieve better performance. At the same time, json processing also supports SIMD acceleration.
-
-### Release Date
-2024.07.16 - 2024.07.18
 
 ### New
 - [version-controller] add argument channel
