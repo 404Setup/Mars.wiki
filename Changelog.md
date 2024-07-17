@@ -15,14 +15,23 @@
 2024.07.16 - 2024.07.18
 
 ### New
-- [x]  [version-controller] add argument channel
-- [x] [version-family-builds-controller] New API
-- [x] [External Download API (Private)] Actively sniff filenames/file hashes (default: false)
-- [x] [External Download API (Private)] Selectable file name (only available if active sniffing is not enabled or if no file name was detected)
-- [x] [Download API (Public)] Downloadable using file name
-- [x] [Mars] Sha256 processing now supports SIMD acceleration
-- [x] [Mars] Optional json runtime
-- [x] [Mars] (json runtime) sonic optional JITPreTouch
+- [version-controller] add argument channel
+- [version-family-builds-controller] New API
+- [External Download API (Private)] Actively sniff filenames/file hashes (default: false)
+- [External Download API (Private)] Selectable file name (only available if active sniffing is not enabled or if no file name was detected)
+- [Download API (Public)] Downloadable using file name
+- [Mars] Sha256 processing now supports SIMD acceleration
+- [Mars] Optional json runtime
+- [Mars] (json runtime) sonic optional JITPreTouch
+
+
+### Change
+- [External Download API (Private)] `active_gc` is now also available
+- [All Download API (Private)] `active_gc` is now enabled by default
+- [Mars Network] Optimize proxy reading mechanism. When using proxy tools on Windows platform, it is no longer necessary to set http_proxy parameters.
+
+## Fix
+- [External Download API (Private)] a possible memory leak in v1.4.0-Preview
 
 ### Components Version
 - [Private API] v1.3.1 => v1.4.0
