@@ -24,7 +24,7 @@ json:
     # SONIC will process json in the fastest configuration. (not including JITPretouch)
     fast_mode: true
     # Preheating JSON JIT may be able to effectively improve JSON processing performance.
-    jit_pretouch: true
+    jit_pretouch: false
 server:
   # Kind of network listener (default: tcp) The network must be "tcp", "tcp4", "tcp6".
   # If you need to monitor both v4 and v6, select tcp.
