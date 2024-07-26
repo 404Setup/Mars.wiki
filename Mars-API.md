@@ -499,10 +499,13 @@ Result:
 - build: int
 - file: map[string]NewDownloadFileSchema
 
+> When Name and SHA256 are empty, and the sniffing is turned on, they will try to sniff the file name and SHA256 from the URL
+
 #### NewDownloadFileSchema
 ```json
 {
     "name": "string", <- omitempty
+    "sha256": "string", <- omitempty
     "url": "string"
 }
 ```
