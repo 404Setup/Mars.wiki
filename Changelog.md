@@ -1,4 +1,12 @@
-## v1.4.0 EA (Pre release)
+## v1.4.1
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.1/total?color=red&style=flat-square)
+
+### Fix
+- [External Download API (Private)] Due to the failure of the File field, the reading fails
+- [External Download API (Private)] When checking the Filename (name) and SHA256, I still trigger the sniff
+- [External Download API (Private)] Unexpected data in the sniffing mode causes a lot of garbage
+
+## v1.4.0
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.0/total?color=red&style=flat-square)
 
 > I re-set up the toolchain and automation so I can now provide builds for amdv1-v4 again, and additionally provide arm64 builds.
