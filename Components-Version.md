@@ -1,4 +1,4 @@
-- Mars Core: v1.4.0 (2024-07-17)
+- Mars Core: v1.4.2 (2024-08-27)
 - Private API: v1.4.0 (2024-07-17)
-- Public API: v1.4.0 (2024-07-17)
+- Public API: v1.4.2 (2024-08-27)
 - Database: v1.3.2 (2024-07-13)
