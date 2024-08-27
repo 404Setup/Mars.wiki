@@ -123,6 +123,11 @@ The public API does not require authentication.
 ```
 
 ## version-build-controller
+
+### v1.4.2
+Starting from this version, {build} can be `latest`
+
+### Before v1.4.2
 `[GET] /v2/projects/{project}/versions/{version}/builds/{build}`
 
 ```json
@@ -160,6 +165,9 @@ The public API does not require authentication.
 
 ### v1.1.0
 `[GET] /v2/projects/{project}/versions/{version}/builds/{build}/downloads/{downloadID}`
+
+### v1.4.2
+Starting from this version, {build} can be `latest`
 
 ## version-family-controller
 ### Before v1.3.0
