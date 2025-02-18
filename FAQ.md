@@ -22,3 +22,10 @@ In the AMD64 architecture in Golang, there are [four architectural levels](https
 - v4: all v3 instructions, plus AVX512F, AVX512BW, AVX512CD, AVX512DQ, AVX512VL.
 
 It is recommended to run Mars on a processor that supports v3-v4, which can bring higher performance improvements. The arm64 architecture processor only includes sha256 calculation acceleration.
+
+## Can Mars builds be provided for other operating systems/CPU architectures?
+**No.**
+
+Mars only provides compatibility for x64 by default, arm64 is only attached.
+
+I don't have a test environment other than Windows and Linux, and I can't guarantee whether Mars will run well in it.
