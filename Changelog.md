@@ -1,3 +1,26 @@
+## v1.4.3
+> This version is not ready yet. The changelog that has been filled in is the content that has been completed.
+> Re-provide full builds of each version
+
+### New
+- [Public/Private API] The following APIs support DELETE operations: `download-controller`, `version-build-controller`
+
+### Change
+- [Runtime] Golang compiler upgrade: v1.23.0 => v1.24.0
+- Dependency Updates
+
+## v1.4.2
+![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.2/total?color=red&style=flat-square)
+
+> The new Golang compiler breaks my cross-compilation toolchain, that's why no arm64 builds on linux are provided.
+
+### New
+- `{build}` in `version-build-controller` and `download-controller` can be `latest`
+
+### Change
+- [Runtime] Golang compiler upgrade: v1.22.5 => v1.23.0
+- Dependency Updates
+
 ## v1.4.1
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.1/total?color=red&style=flat-square)
 
