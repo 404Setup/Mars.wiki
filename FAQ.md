@@ -7,6 +7,14 @@ After I replaced fasthttp with gin, turned off active GC, and then uploaded to v
 
 Since I didn't have git setup, I wasted an hour of my life testing it and then slowly rolling it back. So now Mars is still based on fasthttp.
 
+## Why aren't it recommended for ordinary users to use Mars?
+
+First of all, it is suitable for people who want to build hardware that has the same effect as papermc.io but lacks some large memory. Mars does not need a huge JVM and is compatible with SQLITE mode. Download, configure, launch, and then available.
+
+If you are a regular user, you will find that Mars is basically useless to you and you can't find any scenarios that can use it.
+
+If you are a non-Minecraft Server Fork developer, then Mars is not for you, and you will find that there are a lot of builds under a version, and your API doesn't need to be that complicated.
+
 ## Can I use TLS on Mars?
 It is not recommended to do this. Although I added TLS support in 1.3.0, it is still experimental. You should close the public access of the Mars port in the firewall, and then use software such as caddy, nginx to proxy its traffic.
 
