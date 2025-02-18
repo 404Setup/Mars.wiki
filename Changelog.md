@@ -1,7 +1,9 @@
 ## v1.4.3
 > This version is not ready yet. The changelog that has been filled in is the content that has been completed.
 > 
-> Re-provide full builds of each version
+> Re-provide full builds of each version.
+> 
+> Mars will release source code this week and switch from proprietary license to GPL license.
 
 ### New
 - [Public/Private API] The following APIs support DELETE operations: `download-controller`, `version-build-controller`
