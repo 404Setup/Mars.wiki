@@ -5,6 +5,8 @@
 > 
 > Mars will release source code this week and switch from proprietary license to GPL license.
 
+**Release Date:** NONE
+
 ### New
 - [Public/Private API] The following APIs support DELETE operations: `download-controller`, `version-build-controller`
 
@@ -17,6 +19,8 @@
 
 > The new Golang compiler breaks my cross-compilation toolchain, that's why no arm64 builds on linux are provided.
 
+**Release Date:** 2024/08/27
+
 ### New
 - `{build}` in `version-build-controller` and `download-controller` can be `latest`
 
@@ -26,6 +30,8 @@
 
 ## v1.4.1
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.4.1/total?color=red&style=flat-square)
+
+**Release Date:** 2024/07/26
 
 ### Fix
 - [External Download API (Private)] Due to the failure of the File field, the reading fails
@@ -38,6 +44,8 @@
 > I re-set up the toolchain and automation so I can now provide builds for amdv1-v4 again, and additionally provide arm64 builds.
 >
 > Starting from v1.4.0, some components start to use SIMD acceleration, using processors that support avx512, and the amdv4 build package can achieve better performance. At the same time, json processing also supports SIMD acceleration.
+
+**Release Date:** 2024/07/17
 
 ### New
 - [version-controller] add argument channel
@@ -69,6 +77,8 @@ The configuration format from v1.3.0 to v1.4.0 is incompatible and cannot be upg
 ## v1.3.2
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.2/total?color=red&style=flat-square)
 
+**Release Date:** 2024/07/13
+
 ### Change
 - [Family Database] Remove `id` field
 
@@ -77,6 +87,9 @@ The database formats from `v1.2.0` to `v1.3.2` are incompatible and cannot be up
 
 ## v1.3.1
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.1/total?color=red&style=flat-square)
+
+**Release Date:** 2024/07/11
+
 ### Change
 - [Mars] Mysql dependency update
 - [External Download API (Private)] Improved UUID generation mechanism
@@ -84,6 +97,9 @@ The database formats from `v1.2.0` to `v1.3.2` are incompatible and cannot be up
 
 ## v1.3.0
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.3.0/total?color=red&style=flat-square)
+
+**Release Date:** 2024/07/10
+
 ### New
 - [Download API (Private)] All Recycled (after successful call, default: false)
 - [Download API (Public/Private)] Support third-party link download
@@ -104,6 +120,9 @@ The configuration format from v1.2.0 to v1.3.0 is incompatible and cannot be upg
 
 ## v1.2.0
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.2.0/total?color=red&style=flat-square)
+
+**Release Date:** 2024/07/07
+
 ### New
 - [Download API (Private)] Active GC (after successful call, default: false)
 
@@ -129,6 +148,9 @@ fasthttp will cause the file to remain in memory after being read, but will not 
 
 ## v1.1.0
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.1.0/total?color=red&style=flat-square)
+
+**Release Date:** 2024/07/06
+
 ### New
 - [Download API (Private)] There can now be multiple files in a Downloads structure
 - [Download API (Public)] The corresponding document can be downloaded by specifying the ID
@@ -149,4 +171,7 @@ The configuration format from v1.0.0 to v1.1.0 is incompatible and cannot be upg
 
 ## v1.0.0
 ![download](https://img.shields.io/github/downloads/LevelTranic/Mars/v1.0.0/total?color=red&style=flat-square)
+
+**Release Date:** 2024/07/05
+
 mars release
