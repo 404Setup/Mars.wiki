@@ -10,8 +10,11 @@
 ### New
 - [Public/Private API] The following APIs support DELETE operations: `download-controller`, `version-build-controller`
 
+### Fix
+- Fixed a possible crash caused by uninitialized variables
+
 ### Change
-- [Runtime] Golang compiler upgrade: v1.23.0 => v1.24.0
+- [Runtime] Golang compiler upgrade: v1.23.0 => v1.24.1
 - Dependency Updates
 
 ## v1.4.2
