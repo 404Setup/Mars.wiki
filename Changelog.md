@@ -9,6 +9,7 @@
 
 ### New
 - [Public/Private API] The following APIs support DELETE operations: `download-controller`, `version-build-controller`
+- Add go-json back to the json adapter
 
 ### Fix
 - Fixed a possible crash caused by uninitialized variables
