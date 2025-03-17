@@ -17,7 +17,7 @@ all_recycled: false
 active_sniffing: false
 json:
   # JSON runtime selection, default is sonic (amd64 only).
-  # Supported JSON runtimes: std2, sonic, sonnet, segmentio
+  # Supported JSON runtimes: std2, sonic, sonnet, segmentio, gojson
   runtime: sonic
   # Sonic only supports amd64 environment and requires the CPU to support at least AVX2.
   sonic:
