@@ -10,6 +10,7 @@
 ### New
 - [Public/Private API] The following APIs support DELETE operations: `download-controller`, `version-build-controller`
 - Add go-json back to the json adapter
+- When the configuration file needs to be upgraded, it stops running and requires manual updates.
 
 ### Fix
 - Fixed a possible crash caused by uninitialized variables
