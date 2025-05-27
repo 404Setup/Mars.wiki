@@ -2,6 +2,8 @@
 > This version is not ready yet. The changelog that has been filled in is the content that has been completed.
 > 
 > Re-provide full builds of each version.
+>
+> Starting with this release, the source code has been publicly released and the license has been switched from a proprietary license to LGPL 3.0
 
 **Release Date:** NONE
 
