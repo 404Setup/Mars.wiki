@@ -2,8 +2,6 @@
 > This version is not ready yet. The changelog that has been filled in is the content that has been completed.
 > 
 > Re-provide full builds of each version.
-> 
-> Mars will release source code this week and switch from proprietary license to GPL license.
 
 **Release Date:** NONE
 
