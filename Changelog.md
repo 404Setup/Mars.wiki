@@ -16,7 +16,7 @@
 ### Change
 - When creating a project, you should pass in the correct case instead of all lowercase
 - String validity verification will now be enforced
-- [Runtime] Golang compiler upgrade: v1.23.0 => v1.24.1
+- [Runtime] Golang compiler upgrade: v1.23.0 => v1.24.3
 - Dependency Updates
 
 ## v1.4.2
